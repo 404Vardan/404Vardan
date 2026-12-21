@@ -71,13 +71,7 @@
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <sub>03 &nbsp; / &nbsp; PRODUCT ENGINEERING</sub>
-      <h3>KALA ERP</h3>
-      <p>Private product work: a multi-company operating system for textile businesses, spanning inventory, accounting, manufacturing and wholesale workflows.</p>
-      <p>
-        <img src="https://img.shields.io/badge/repository-private-26343d?style=flat&logo=github&logoColor=dce5ec" alt="Private repository" />
-        <img src="https://img.shields.io/badge/domain-textile_ERP-26343d?style=flat" alt="Textile ERP" />
-      </p>
+      
       <sub>TypeScript · React · PostgreSQL · Supabase</sub>
     </td>
   </tr>
