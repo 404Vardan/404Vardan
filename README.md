@@ -1,65 +1,38 @@
-<div align="center">
-  <img src="assets/hero.gif" alt="Vardan Desai — animated 3D torus-knot study" width="100%" />
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/404-still.webp" />
+  <img src="assets/404.webp" alt="Liquid chrome 404 that melts into the name Vardan" width="100%" />
+</picture>
 
-  <p><sub>B.Tech CSE (AI/ML) · Woxsen University · Hyderabad, India</sub></p>
-  <p>
-    <a href="https://github.com/404Vardan">GitHub</a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/404Vardan?tab=repositories">Repositories</a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/404Vardan/SENTINEL-AI">SENTINEL</a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/404Vardan/saarthi-welfare-intelligence">SAARTHI</a>
-  </p>
-</div>
+### I'm Vardan Desai. I build AI tools that have to show their working.
 
----
-
-<div align="center">
-  <sub>01 — PROFILE</sub>
-  <h2>Building software with purpose.</h2>
-  <p>
-    I’m a computer science student interested in applied AI and product engineering.
-    I enjoy moving from a problem statement to a working system, then making the details
-    reliable.
-  </p>
-</div>
+I study computer science (AI/ML) at Woxsen University in Hyderabad. So far that has meant one tool for broken servers and one for government benefits.
 
 <br />
 
-<div align="center"><sub>02 — SELECTED WORK</sub></div>
+<a href="https://github.com/404Vardan/SENTINEL-AI">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/sentinel-still.webp" />
+    <img src="assets/sentinel.webp" alt="Sentinel: reads your production logs and explains what broke. Works offline." width="100%" />
+  </picture>
+</a>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/404Vardan/SENTINEL-AI">SENTINEL ↗</a></h3>
-      <p>Offline-first incident triage that turns production logs and runbooks into evidence-backed reports.</p>
-      <p><a href="https://sentinel-ai-uti1.onrender.com">Live demo ↗</a> &nbsp;·&nbsp; <a href="https://github.com/404Vardan/SENTINEL-AI/tree/main/docs">Architecture ↗</a></p>
-      <sub>Python · FastAPI · Next.js · SQLite</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/404Vardan/saarthi-welfare-intelligence">SAARTHI ↗</a></h3>
-      <p>Welfare intelligence with explainable, rule-based eligibility decisions and citizen-facing workflows.</p>
-      <p><a href="https://saarthi-welfare-intelligence.vercel.app">Live demo ↗</a> &nbsp;·&nbsp; <a href="https://github.com/404Vardan/saarthi-welfare-intelligence/tree/main/docs">Documentation ↗</a></p>
-      <sub>JavaScript · React · Supabase · Rule engines</sub>
-    </td>
-  </tr>
-</table>
+**[Try Sentinel](https://sentinel-ai-uti1.onrender.com)** &nbsp;&nbsp; [Code](https://github.com/404Vardan/SENTINEL-AI) &nbsp;&nbsp; [Architecture](https://github.com/404Vardan/SENTINEL-AI/tree/main/docs)<br />
+Every report cites the log lines and runbooks it came from. Python, FastAPI, Next.js, SQLite.
 
 <br />
 
-<div align="center">
-  <sub>03 — TOOLBOX</sub>
-  <p>Python &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; React &nbsp;·&nbsp; Next.js &nbsp;·&nbsp; FastAPI &nbsp;·&nbsp; PostgreSQL &nbsp;·&nbsp; Docker &nbsp;·&nbsp; Git</p>
-  <br />
-  <sub>04 — EXPLORING</sub>
-  <p>Agentic AI &nbsp;·&nbsp; AI engineering &nbsp;·&nbsp; Backend architecture &nbsp;·&nbsp; Reliable systems</p>
-</div>
+<a href="https://github.com/404Vardan/saarthi-welfare-intelligence">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/saarthi-still.webp" />
+    <img src="assets/saarthi.webp" alt="Saarthi: finds the welfare schemes you qualify for, and shows the rule behind each answer." width="100%" />
+  </picture>
+</a>
 
----
+**[Try Saarthi](https://saarthi-welfare-intelligence.vercel.app)** &nbsp;&nbsp; [Code](https://github.com/404Vardan/saarthi-welfare-intelligence) &nbsp;&nbsp; [Documentation](https://github.com/404Vardan/saarthi-welfare-intelligence/tree/main/docs)<br />
+Eligibility comes from written rules, so you can always see why. JavaScript, React, Supabase.
 
-<div align="center">
-  <a href="https://github.com/404Vardan?tab=repositories">Explore my repositories ↗</a>
-  <br />
-  <sub>Still learning. Still building.</sub>
-</div>
+<br />
+
+<img src="assets/ribbon.svg" alt="Python, TypeScript, JavaScript, React, Next.js, FastAPI, PostgreSQL, Docker, Git" width="100%" />
+
+Right now I'm learning agentic AI and backend architecture. [See everything I've made](https://github.com/404Vardan?tab=repositories).
