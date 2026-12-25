@@ -33,7 +33,7 @@ def build(fr):
     me.normals_split_custom_set_from_vertices(n.tolist()); return me
 s=reset(rw,rh,sm,'#1238E8'); chrome=mat('chrome','#F2F3F6',1,.045)
 ob=bpy.data.objects.new('o',bpy.data.meshes.new('e')); bpy.context.collection.objects.link(ob)
-camera((0,-1.6,17),11,(0,0,0))
+camera((0,-1.6,17),21 if rw/rh>3 else 11,(0,0,0))  # wide = slim strip
 dot=chrome_world(STUDIO)
 key=area((-5,6,9),(4,3),'#FFFFFF',1500); fill=area((7,-3,8),(5,5),'#C9D3FF',260)
 key.visible_glossy=fill.visible_glossy=False
