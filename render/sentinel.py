@@ -2,16 +2,16 @@ import sys,math,os; sys.path.insert(0,'render')
 from studio import *
 import bmesh
 N=88; out,rw,rh,sm=sys.argv[1],int(sys.argv[2]),int(sys.argv[3]),int(sys.argv[4]); frames=eval(sys.argv[5])
-s=reset(rw,rh,sm,'#FF6FAE',wall_z=-1.5); Z=-1.49
+s=reset(rw,rh,sm,'#FF6FAE',wall_z=-1.5); Z=-1.49; MINI=rh/rw>.6  # the squarer grid version
 D='fonts/DelaGothicOne.ttf'; F='fonts/FamiljenBold.ttf'
-text('SENTINEL',D,(-5.72,-2.18,Z),2,'#D3120A',fit=11.4)
-text('Reads your production logs\nand explains what broke.\nWorks offline.',F,(-5.6,1.78,Z),.56,'#D3120A')
-camera((0,0,18),12*19.5/18*.985,(0,0,0))
+text('SENTINEL',D,(-4.45,1.85,Z) if MINI else (-5.72,-2.18,Z),2,'#D3120A',fit=8.9 if MINI else 11.4)
+text('Reads your logs\nand explains\nwhat broke.' if MINI else 'Reads your production logs\nand explains what broke.\nWorks offline.',F,(-4.35,-2.0,Z) if MINI else (-5.6,1.78,Z),.62 if MINI else .56,'#D3120A')
+camera((0,0,18),(10 if MINI else 12)*19.5/18*.985,(0,0,0))
 chrome_world(STUDIO)
 k=area((-5,7,9),(3,3),'#FFFFFF',1500); f=area((6,-3,9),(6,6),'#FFE3EE',900); k.visible_glossy=f.visible_glossy=False
 card((-7,3,8),(3,12),'#FFFFFF',1.8); card((4,-8,4),(12,6),'#FF2A6D',1.2); card((9,2,3),(4,9),'#FF7A00',1.1)
 chrome=mat('chrome','#F2F3F6',1,.05)
-root=empty((3.1,.5,.35)); root.scale=(.87,)*3; R=1.62
+CX,CY=(2.35,-1.0) if MINI else (3.1,.5); root=empty((CX,CY,.35)); root.scale=(.98 if MINI else .87,)*3; R=1.62
 bpy.ops.mesh.primitive_uv_sphere_add(segments=128,ring_count=64,radius=R); ball=bpy.context.object; bpy.ops.object.shade_smooth(); ball.parent=root
 m=mat('eye','#FFFFFF',0,.12); m.node_tree.nodes['Principled BSDF'].inputs['Coat Weight'].default_value=1; ball.data.materials.append(m)
 nt=m.node_tree;Nn=nt.nodes;L=nt.links
@@ -60,5 +60,5 @@ for fr in frames:
     t=fr/N; y,pi,l=keys(YAW,t),keys(PIT,t),keys(LID,t); a=2*math.pi*t
     ball.rotation_euler=(math.radians(pi),math.radians(y),0)
     up.rotation_euler=(math.radians(-(4+(42+pi*-.5)*l)),0,0); lo.rotation_euler=(math.radians(-4+(34)*l),0,0)
-    root.rotation_euler=(math.radians(3*math.sin(a)),math.radians(y*.3),math.radians(-7+2*math.sin(a))); root.location.y=.5+.05*math.sin(a)
+    root.rotation_euler=(math.radians(3*math.sin(a)),math.radians(y*.3),math.radians(-7+2*math.sin(a))); root.location.y=CY+.05*math.sin(a)
     s.render.filepath=os.path.abspath(p); bpy.ops.render.render(write_still=True)
